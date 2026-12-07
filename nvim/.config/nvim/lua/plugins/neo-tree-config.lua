@@ -16,7 +16,7 @@ require("neo-tree").setup({
 
   -- === Настройки файловой системы ===
   filesystem = {
-    bind_to_cwd = false,
+    bind_to_cwd = true,
     follow_current_file = {
       enabled = false,
       leave_dirs_open = false,
