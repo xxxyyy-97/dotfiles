@@ -28,7 +28,7 @@ local BASE_ACTIONS = {
   -- терминал
   { key = '<leader>tt', fn ='<Cmd>tabnew | terminal<CR>',   desc = 'Новая вкладка с терминалом' },
   { key = 'jj',         fn = '<C-\\><C-n>',                 desc = 'Выход из терминала',                  mode = 't' },
-  { key = '<esc>',      fn = '<C-\\><C-n>',                 desc = 'Выход из терминала',                  mode = 't' },
+  -- { key = '<esc>',      fn = '<C-\\><C-n>',                 desc = 'Выход из терминала',                  mode = 't' },
 
   -- разделение окна
   { key = '<leader>sT', fn ='<Cmd>split | terminal<CR>',    desc = 'Открыть терминал в нижнем сплит-окне' },
