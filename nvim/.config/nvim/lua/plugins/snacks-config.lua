@@ -7,7 +7,7 @@ require("snacks").setup({
   notifier = { enabled = true },     -- всплывающие уведомления
   dashboard = { enabled = false },   -- отключено (не мешает при запуске)
   picker = { enabled = false },      -- отключено (используете fzf-lua)
-  image = { enabled = false },       -- отключено (убирает ошибки про magick/kitty)
+  image = { enabled = true },       -- отключено (убирает ошибки про magick/kitty)
   scroll = { enabled = true },      -- плавная прокрутка
   words = { enabled = true },
 })
