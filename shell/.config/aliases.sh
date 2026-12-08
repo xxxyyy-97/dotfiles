@@ -1,8 +1,8 @@
 #!/bin/bash
 
 # --- Neovim ---
+alias vv="VIMRUNTIME=$HOME/neovim/runtime NVIM_APPNAME=nvim $HOME/neovim/build/bin/nvim"
 alias v="nvim"
-alias vv="NVIM_APPNAME=kek nvim"
 alias sv="sudo nvim"
 
 # --- Git / Tools ---
