@@ -71,7 +71,7 @@ nnoremap <silent> <leader>h :<C-u>nohlsearch<CR>
 nnoremap <silent> <leader>c :<C-u>set list!<CR>
 nnoremap <silent> <leader>n :<C-u>set relativenumber!<CR>
 nnoremap <silent> <F2>      :<C-u>set paste!<CR>
-nnoremap <leader>f :find <Space>
+" nnoremap <leader>f :find <Space>
 nnoremap <silent> <leader>e :<C-u>Lexplore 30<CR>
 nnoremap <expr> j v:count ? 'j' : 'gj'
 nnoremap <expr> k v:count ? 'k' : 'gk'
