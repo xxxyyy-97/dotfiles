@@ -6,3 +6,4 @@ vim.pack.add({
 local cmp = require('blink.cmp')
 cmp.build():pwait()   -- скачает/соберёт нативный fuzzy-модуль
 cmp.setup({})
+require("keymap.blink-cmp")
