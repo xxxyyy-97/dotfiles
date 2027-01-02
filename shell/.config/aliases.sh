@@ -16,6 +16,9 @@ alias mf='uv run mf'
 # управление debezium-коннекторами
 alias jikkou='docker compose run --rm jikkou'
 
+# docker compose
+alias docker-compose='docker compose'
+
 # yazi
 function yz() {
 	local tmp="$(mktemp -t "yazi-cwd.XXXXXX")" cwd
